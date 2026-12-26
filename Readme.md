@@ -21,11 +21,11 @@ Billing, menu, stock, credit ledger and daily reports in one place. Works offlin
 
 | Billing | Menu | Stock |
 |:---:|:---:|:---:|
-| <img src="docs/images/biling.png" width="220" alt="Billing" /> | <img src="docs/images/menu.png" width="220" alt="Menu" /> | <img src="docs/images/stock.png" width="220" alt="Stock" /> |
+| <img src="doc/biling.png" width="220" alt="Billing" /> | <img src="doc/menu.png" width="220" alt="Menu" /> | <img src="doc/stock.png" width="220" alt="Stock" /> |
 
 | Udhaar (credit) | Report |
 |:---:|:---:|
-| <img src="docs/images/udhar.png" width="220" alt="Udhaar" /> | <img src="docs/images/report.png" width="220" alt="Report" /> |
+| <img src="doc/udhar.png" width="220" alt="Udhaar" /> | <img src="doc/report.png" width="220" alt="Report" /> |
 ---
 
 ## Features
